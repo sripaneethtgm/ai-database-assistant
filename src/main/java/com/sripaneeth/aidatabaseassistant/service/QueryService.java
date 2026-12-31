@@ -5,5 +5,5 @@ import com.sripaneeth.aidatabaseassistant.dto.QueryResponse;
 
 public interface QueryService {
 
-    public QueryResponse process(QueryRequest queryRequest);
+    QueryResponse process(QueryRequest queryRequest);
 }

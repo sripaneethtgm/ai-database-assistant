@@ -34,3 +34,19 @@ build/
 
 # Sensitive configuration
 src/main/resources/application.properties
+
+
+# Sensitive configurations
+application-*.properties
+application*.yml
+application*.yaml
+!application-example.properties
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/

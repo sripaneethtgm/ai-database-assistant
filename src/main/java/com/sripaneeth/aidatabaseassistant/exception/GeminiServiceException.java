@@ -1,0 +1,8 @@
+package com.sripaneeth.aidatabaseassistant.exception;
+
+public class GeminiServiceException extends RuntimeException {
+
+    public GeminiServiceException(String message, Throwable cause) {
+        super(message, cause);
+    }
+}
